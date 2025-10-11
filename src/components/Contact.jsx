@@ -26,7 +26,7 @@ const Contact = () => {
           <a href="https://www.google.com" target="_blank" className="items">
             <FaSquareXTwitter className="icons" />
           </a>
-          <a href="https://github.com/malikzeeshanaziz672-hub/portfolio" target="_blank" className="items">
+          <a href="https://github.com/malikzeeshanaziz672-hub" target="_blank" className="items">
             <FaGithubSquare className="icons" />
           </a>
           <a
