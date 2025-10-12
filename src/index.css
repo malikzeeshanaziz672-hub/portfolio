@@ -214,9 +214,11 @@ a {
 .skills .items .item {
   width: calc(100%);
 }
-   /* .nav_bar .right{
-    max-width: 10%;
-    
+.contact-icon .items{
+  border-radius: 50%;
+    height: 50px;
+  width: 70px;
+}
 
-   } */
+  
 }
