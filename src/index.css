@@ -40,6 +40,7 @@ a {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  
 }
 
 .home .left {
@@ -179,4 +180,43 @@ a {
 
 .contact-icon .items .icons {
   font-size: 2rem;
+}
+
+@media screen and  (max-width : 780px) {
+  .nav_bar{
+    width: 100%;
+  }
+  .nav_bar .nav_items{
+    padding: 10px;
+    font-size: 1.2rem;
+  }
+   .nav_bar {
+ gap: 30px;
+  flex-direction: column;
+}
+   .home{
+    flex-direction: column;
+   }
+   .home .left{
+    width: 100%;
+    margin-top: 40px;
+   }
+   .home .right .img{
+      margin-top: 40px;
+    margin-bottom: 30px;
+   }
+  
+.skills{
+  margin-top: 50px;
+  width: 100%;
+}
+
+.skills .items .item {
+  width: calc(100%);
+}
+   /* .nav_bar .right{
+    max-width: 10%;
+    
+
+   } */
 }
